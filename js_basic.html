@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Basic</title>
+</head>
+<body>
+  <script>
+    const placeName = "วัดพระแก้ว";
+    let ticketPrice = 500;
+    let visitors = 47;
+
+    document.write("<h1>ยินดีต้อนรับสู่ " + placeName + "</h1>");
+    document.write("<p>สถานที่: " + placeName + "</p>");
+    document.write("<p>ราคาบัตรเข้าชม: " + ticketPrice + " บาท</p>");
+    document.write("<p>จำนวนผู้เข้าชม: " + visitors + " คน</p>");
+
+    console.log("สถานที่:", placeName);
+    console.log("ราคาบัตร:", ticketPrice);
+    console.log("จำนวนผู้เข้าชม:", visitors);
+
+    let totalPrice = ticketPrice * visitors;
+    let groupSize = 3;
+    let remainder = visitors % groupSize;
+    let groups = Math.floor(visitors / groupSize);
+
+    document.write("<p>ราคารวมทั้งหมด = " + ticketPrice + " × " + visitors + " = " + totalPrice + " บาท</p>");
+    document.write("<p>แบ่งกลุ่มละ " + groupSize + " คน ได้ " + groups + " กลุ่ม เหลือเศษ " + remainder + " คน (" + visitors + " % " + groupSize + ")</p>");
+
+    console.log("ราคารวมทั้งหมด:", totalPrice);
+    console.log("เศษจากการแบ่งกลุ่ม:", remainder);
+
+    let age = 20;
+
+    document.write("<p>อายุนักท่องเที่ยว: " + age + " ปี</p>");
+    if (age >= 18) {
+      document.write("<p>สามารถซื้อบัตรราคาผู้ใหญ่ได้</p>");
+      console.log("สามารถซื้อบัตรราคาผู้ใหญ่ได้");
+    } else {
+      document.write("<p>ได้รับสิทธิ์ส่วนลดราคาเด็ก/นักเรียน</p>");
+      console.log("ได้รับสิทธิ์ส่วนลดราคาเด็ก/นักเรียน");
+    }
+
+    for (let i = 1; i <= 5; i++) {
+      document.write("<p>รอบการเข้าชมที่ " + i + " : " + placeName + "</p>");
+      console.log("รอบการเข้าชมที่ " + i);
+    }
+  </script>
+</body>
+</html>
